@@ -1,0 +1,345 @@
+{
+  "app": {
+    "name": "AATC VMS"
+  },
+  "nav": {
+    "schedule": "Today's Schedule",
+    "requests": "Requests & Alerts",
+    "visitors": "Visitors",
+    "switchAccount": "Switch Account",
+    "accountSettings": "Account Settings",
+    "help": "Help/Support",
+    "logout": "Logout"
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Access the Visitor Management System",
+    "email": "Email",
+    "emailPlaceholder": "name@aatc.org",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "forgot": "Forgot password?",
+    "submit": "Sign in",
+    "signingIn": "Signing in…",
+    "error": "Invalid email or password.",
+    "or": "or",
+    "okta": "Login with Okta SSO",
+    "createFirstAdmin": "Set up the first admin account"
+  },
+  "dashboard": {
+    "hub": "VMC HUB",
+    "welcome": "Welcome {name}",
+    "records": "Visitor Records",
+    "selectAll": "Select all visitors",
+    "filters": {
+      "searchPlaceholder": "Search visitor, host, floor, pass id",
+      "allVisitTypes": "All Visit types",
+      "allPurpose": "All Purpose",
+      "search": "Search"
+    },
+    "stats": {
+      "onsite": "Onsite Visitors",
+      "checkedIn": "Checked-in Today",
+      "checkedOut": "Checked-Out Today"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "registerWalkIn": "Register Walk-In",
+      "newInvite": "New Invite Request",
+      "formComingSoonTitle": "Coming soon",
+      "formComingSoon": "This form is being built and will be available shortly."
+    },
+    "activity": {
+      "title": "View your activity"
+    },
+    "range": {
+      "today": "Today",
+      "last7": "Last 7 days",
+      "custom": "Custom"
+    },
+    "channel": {
+      "invited": "Invited",
+      "walkIn": "Walk-in"
+    },
+    "actions": {
+      "checkIn": "Check-In",
+      "checkOut": "Check-Out",
+      "viewDetails": "View Details"
+    },
+    "columns": {
+      "visitor": "Visitor",
+      "channel": "Channel",
+      "hostUnit": "Host / Floor / Unit",
+      "purpose": "Purpose",
+      "timeCreated": "Time Created",
+      "status": "Status",
+      "action": "Action"
+    }
+  },
+  "common": {
+    "notifications": "Notifications",
+    "logout": "Log out",
+    "allStatus": "All Status"
+  },
+  "requests": {
+    "title": "Requests & Alerts",
+    "tabs": { "all": "All", "requests": "Requests", "alerts": "Alerts" },
+    "typeRequest": "Visit Request",
+    "typeAlert": "Alerts",
+    "createdBy": "Created by",
+    "notesCount": "{count} notes",
+    "empty": "No requests or alerts",
+    "detailTitle": "Visit Request Details",
+    "alertDetailTitle": "Alert Details",
+    "visitorAwaiting": "Awaiting Approval",
+    "vmcReception": "VMC Reception",
+    "noNotes": "No remarks yet.",
+    "addNotePlaceholder": "Add a note…",
+    "status": {
+      "awaitingApproval": "Awaiting CSO Approval",
+      "approvedByCso": "Approved by CSO",
+      "deniedByCso": "Denied by CSO",
+      "cancelled": "Cancelled",
+      "onsite": "Onsite",
+      "checkedOut": "Checked Out",
+      "expired": "Expired",
+      "open": "Open",
+      "acknowledged": "Acknowledged",
+      "resolved": "Resolved",
+      "dismissed": "Dismissed"
+    },
+    "timeline": {
+      "inviteCreated": "Invite Created",
+      "awaitingApproval": "Awaiting CSO Approval",
+      "checkedIn": "Checked In",
+      "passIssued": "Pass Issued",
+      "checkedOut": "Checked out"
+    },
+    "sections": {
+      "hostDetails": "Host/Unit /Floor Details",
+      "floor": "Floor",
+      "visitorInfo": "Visitor Information",
+      "trackStatus": "Track request status",
+      "purposeOfVisit": "Purpose of visit",
+      "purposeCategory": "Purpose Category",
+      "scheduledFor": "Scheduled for",
+      "origin": "Request origin",
+      "createdByLabel": "Created by",
+      "timeCreated": "Time Created",
+      "source": "Source",
+      "role": "Role",
+      "remarks": "Remarks/notes",
+      "reason": "Reason"
+    },
+    "actions": {
+      "cancelRequest": "Cancel Request",
+      "addNote": "Add Note",
+      "editRequest": "Edit Request",
+      "save": "Save",
+      "cancel": "Cancel",
+      "resolve": "Resolve",
+      "approve": "Approve",
+      "deny": "Deny",
+      "confirmDeny": "Confirm denial"
+    },
+    "denyReasonPlaceholder": "Reason for denial"
+  },
+  "language": {
+    "select": "Select language",
+    "en": "English",
+    "fr": "French",
+    "ar": "Arabic"
+  },
+  "roles": {
+    "SUPER_ADMIN": "Super Admin",
+    "ADMIN": "Admin",
+    "AUDITOR": "Auditor",
+    "STAFF": "Staff",
+    "VMC": "VMC Reception",
+    "GATE": "Gate"
+  },
+  "signup": {
+    "title": "Create admin account",
+    "subtitle": "Set up the first administrator for the VMS",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Jane Doe",
+    "email": "Email",
+    "emailPlaceholder": "name@aatc.org",
+    "password": "Password",
+    "passwordPlaceholder": "At least 8 characters",
+    "submit": "Create account",
+    "submitting": "Creating…",
+    "error": "Could not create the account.",
+    "closedTitle": "Setup complete",
+    "closedSubtitle": "An admin already exists. Please sign in instead.",
+    "goToLogin": "Go to login"
+  },
+  "invite": {
+    "titleInvite": "Create Invite Request",
+    "titleWalkin": "Create Walk-In Visit",
+    "subtitle": "Fill out the form below to send invitation to your guests",
+    "steps": {
+      "visitor": "Visitor Details",
+      "host": "Host Details",
+      "visit": "Visit Details",
+      "summary": "Summary"
+    },
+    "sections": {
+      "visitorDetails": "Visitor details",
+      "visitPurpose": "Visit Purpose",
+      "hostDetails": "Host details"
+    },
+    "importCsv": "Import guests from CSV",
+    "downloadTemplate": "Download CSV Template",
+    "addVisitor": "Add Visitor",
+    "removeVisitor": "Remove",
+    "fields": {
+      "fullName": "Enter Visitors Full name",
+      "fullNamePlaceholder": "Enter fullname",
+      "email": "Visitor Email",
+      "emailPlaceholder": "e.g. david@gmail.com",
+      "organization": "Organization",
+      "organizationPlaceholder": "Enter organization",
+      "phone": "Visitor Phone",
+      "phonePlaceholder": "+234 000-00-000",
+      "host": "Select Host/Staff",
+      "hostPlaceholder": "Add a staff / host",
+      "floor": "Floor/Department",
+      "floorPlaceholder": "Select floor",
+      "purpose": "Visit Purpose",
+      "purposePlaceholder": "Select visit category",
+      "dateTime": "Visit Date and Time",
+      "notes": "Visit notes",
+      "notesPlaceholder": "Enter visit notes"
+    },
+    "summary": {
+      "host": "Select Host/Staff",
+      "dateTime": "Visit Date and Time",
+      "clearance": "Visit Clearance",
+      "pending": "Pending",
+      "approved": "Approved"
+    },
+    "showAllVisitors": "Show All Visitors ({count})",
+    "showLessVisitors": "Show Less Visitors",
+    "goToHost": "Go to Host details",
+    "review": "Review Details",
+    "submitInvite": "Send Invite Request",
+    "submitWalkin": "Create Walk-In Visit",
+    "submitting": "Submitting…",
+    "back": "Back",
+    "cancel": "Cancel",
+    "submitError": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "welcome": "Welcome {name}",
+    "subtitle": "Administration console",
+    "userManagement": "User Management",
+    "userManagementBody": "View users, create accounts and assign roles.",
+    "manageUsers": "Manage users",
+    "pendingTitle": "Pending Requests",
+    "pendingBody": "Review and decide visit requests awaiting approval.",
+    "pendingEmpty": "No requests awaiting approval.",
+    "pendingCount": "{count} awaiting approval"
+  },
+  "staff": {
+    "welcome": "Welcome {name}",
+    "subtitle": "Staff workspace",
+    "placeholderTitle": "Staff dashboard",
+    "placeholderBody": "This dashboard is a placeholder and will be built out soon."
+  },
+  "gate": {
+    "welcome": "Welcome {name}",
+    "subtitle": "Gate operations",
+    "placeholderTitle": "Gate dashboard",
+    "placeholderBody": "This dashboard is a placeholder and will be built out soon."
+  },
+  "users": {
+    "title": "User Management",
+    "newUser": "New user",
+    "empty": "No users yet",
+    "active": "Active",
+    "inactive": "Inactive",
+    "editRoles": "Edit roles",
+    "editRolesFor": "Edit roles — {name}",
+    "delete": "Delete",
+    "deleteConfirmTitle": "Delete user",
+    "deleteConfirmBody": "Delete {name}? Their account is removed but the records and actions they created are kept.",
+    "deleteError": "Could not delete this user.",
+    "columns": {
+      "user": "User",
+      "roles": "Roles",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "form": {
+      "fullName": "Full name",
+      "email": "Email",
+      "password": "Password",
+      "roles": "Roles",
+      "create": "Create user",
+      "save": "Save changes",
+      "cancel": "Cancel"
+    }
+  },
+  "settings": {
+    "title": "Account Settings",
+    "tabs": {
+      "profile": "Profile Information",
+      "desk": "My Desk",
+      "preferences": "Security/Preferences"
+    },
+    "profile": {
+      "personalInfo": "Personal Information",
+      "personalInfoHelp": "Enter your personal information as it is on your valid ID card for verification.",
+      "editProfile": "Edit profile",
+      "uploadError": "Could not upload the image.",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "role": "Role",
+      "station": "Station active",
+      "save": "Save changes"
+    },
+    "password": {
+      "title": "Password",
+      "help": "Change your password at anytime to ensure your account is secure. Changing your password will log you out of all your active sessions.",
+      "current": "Current password",
+      "new": "New password",
+      "confirm": "Confirm new password",
+      "change": "Change Password",
+      "error": "Could not change your password. Check your current password.",
+      "mismatch": "Passwords do not match."
+    },
+    "desk": {
+      "title": "Assigned Desk / Location",
+      "help": "All visiting records are tied to your assigned VMC Machine.",
+      "mainLobby": "Main Lobby"
+    },
+    "activity": {
+      "title": "Login Activity",
+      "help": "View your login activity, report any unusual login to admin immediately.",
+      "current": "Current session",
+      "previous": "Previous session",
+      "notYou": "Not you?",
+      "reportIssue": "Report issue"
+    },
+    "language": {
+      "title": "Global Language",
+      "help": "Change your language preference."
+    },
+    "region": {
+      "title": "Region, time and date",
+      "help": "Select your preferred region, date, and time."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "help": "Stay informed about your account activity.",
+      "newInviteRequest": "New invite request",
+      "csoDenied": "CSO denied request",
+      "csoApproved": "CSO approved request",
+      "flaggedVisitor": "Flagged visitor alert"
+    }
+  }
+}
